@@ -63,6 +63,7 @@ Case studies of API-first businesses billing customers directly through a paymen
 - [How we built it: Usage-based billing](https://stripe.com/blog/how-we-built-it-usage-based-billing) - Stripe's own engineering write-up on building a high-throughput, low-latency metering and revenue-ledger pipeline for billing on raw usage events.
 - [Why Stripe bought Metronome](https://sacra.com/research/why-stripe-bought-metronome/) - Analysis of why AI/API companies such as OpenAI, Anthropic, Databricks, and Nvidia chose a dedicated metering layer over billing usage on Stripe natively, and what that reveals about the limits of native gateway billing at very high event volumes.
 - [Why Stripe usage-based billing is fundamentally broken for AI products](https://hackernoon.com/why-stripe-usage-based-billing-is-fundamentally-broken-for-ai-products) - A practitioner's critique of the timing and reconciliation problems that surface when metering AI/API usage directly against Stripe's billing meters.
+- [Giky API's prepaid usage billing lifecycle](https://gikyapi.com/docs/billing/) - Explains how a prepaid generation API reserves funds at task creation, settles successful work, and handles failed or pending tasks.
 
 ## Developer Portals
 
